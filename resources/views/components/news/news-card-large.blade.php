@@ -9,6 +9,13 @@
 
     {{-- Category --}}
     <div>
-        <x-category-badge :categort="$post->category" />
+        <x-news-category :categort="$post->category" />
     </div>
+
+    {{-- Title --}}
+    <div>
+        <x-news-title :title="$post->title" class="text-2xl" />
+    </div>
+
+
 </article>

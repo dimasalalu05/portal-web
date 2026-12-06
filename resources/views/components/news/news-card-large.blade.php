@@ -1,4 +1,4 @@
-@props(['post'])
+@props(['post', 'titleSize' => 'md', 'showName' => false, 'showCategory' => false, 'showExcerpt' => false])
 
 <article>
 
@@ -8,14 +8,16 @@
     </a>
 
     {{-- Category --}}
-    <div>
-        <x-news-category :categort="$post->category" />
-    </div>
+    <x-news.category :category="$post->category" :showCategory="$showCategory" />
 
     {{-- Title --}}
-    <div>
-        <x-news-title :title="$post->title" class="text-2xl" />
-    </div>
+    <x-news.title :post="$post" :size="$titleSize" />
 
+    {{-- Excerpt --}}
+    @if ($showExcerpt)
+        <x-news.excerpt :post="$post" />
+    @endif
 
+    {{-- Meta: Date and Time Reading --}}
+    <x-news.meta :post="$post" :showName="$showName" />
 </article>

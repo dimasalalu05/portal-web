@@ -13,7 +13,7 @@
     </div>
 
     {{-- UNDERLINE --}}
-    <x-underline color='border-[#6B706D]' weight='border-b-2' padding='pt-3' />
+    <x-ui.underline color='border-[#6B706D]' weight='border-b-2' padding='pt-3' />
 
     {{-- SUB NAVBAR --}}
     <x-sub-navbar />

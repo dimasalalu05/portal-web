@@ -50,4 +50,4 @@
 </header>
 
 {{-- UNDERLINE --}}
-<x-underline margin_top="-mt-3" />
+<x-ui.underline margin_top="-mt-3" />
